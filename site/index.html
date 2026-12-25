@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Awesome Zerolang — Curated Index of Vercel Labs zerolang Ecosystem</title>
+  <meta name="description" content="Explore the zerolang ecosystem: Vercel Labs' toolchain for agent-written machine code (x86-64, AArch64, WebAssembly), 168 verified catalog routines, 27 standalone .hex examples, community repos, benchmarks, and MCP tools.">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const saved = localStorage.getItem("color-scheme");
+      if (saved === "light" || saved === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = saved;
+      }
+    } catch (_) {}
+  </script>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#directory" class="skip-link">Skip to directory</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a href="#top" class="brand" aria-label="Awesome Zerolang home">
+        <svg class="brand-mark" viewBox="0 0 64 64" width="28" height="28" aria-hidden="true">
+          <defs>
+            <linearGradient id="hdr-zl-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#09090b"/>
+              <stop offset="100%" stop-color="#18181b"/>
+            </linearGradient>
+            <linearGradient id="hdr-zl-acc" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#34d399"/>
+              <stop offset="100%" stop-color="#059669"/>
+            </linearGradient>
+          </defs>
+          <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#hdr-zl-bg)" stroke="url(#hdr-zl-acc)" stroke-width="2.6"/>
+          <ellipse cx="32" cy="32" rx="14" ry="19" fill="none" stroke="url(#hdr-zl-acc)" stroke-width="5"/>
+          <line x1="21" y1="45" x2="43" y2="19" stroke="#34d399" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-name">awesome<span class="brand-accent">zerolang</span></span>
+      </a>
+
+      <nav class="header-nav" aria-label="Primary">
+        <a href="#spotlight">Spotlight</a>
+        <a href="#ecosystem">Ecosystem</a>
+        <a href="#repos">Repos</a>
+        <a href="#directory">Directory</a>
+        <a href="https://zerolang.ai" target="_blank" rel="noopener">zerolang.ai</a>
+        <a href="#submit" class="nav-add">+ Add repo</a>
+        <a href="https://github.com/vercel-labs/zerolang" target="_blank" rel="noopener" class="nav-cta">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.55v-2.16c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.25 5.67.41.35.78 1.05.78 2.12v3.14c0 .31.21.67.8.55A11.5 11.5 0 0 0 12 .5Z"/></svg>
+          <span>zerolang</span>
+        </a>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle color scheme">
+          <svg class="theme-icon icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="theme-icon icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <div class="hero-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Vercel Labs Experiment · <span id="hero-release">v0.18.0</span></span>
+          </div>
+          <h1>Everything awesome built with <span class="text-gradient">zerolang</span>.</h1>
+          <p class="hero-sub">
+            A curated index and live explorer for <strong>Vercel Labs&rsquo;</strong> toolchain for agent-written machine code. Describe intent in <code>intent.md</code>, write raw x86-64, AArch64, or WebAssembly bytes, and verify them with <code>zero</code> — no compiler or assembler required.
+          </p>
+          <div class="hero-actions">
+            <a href="#directory" class="btn btn-primary">Explore directory</a>
+            <button type="button" class="btn btn-secondary copy-btn" data-copy="curl -fsSL https://zerolang.ai/install.sh | sh">
+              <span class="mono">$ install zero</span>
+              <span class="copy-hint">Copy</span>
+            </button>
+            <a href="https://zerolang.ai/docs" target="_blank" rel="noopener" class="btn btn-ghost">Read docs ↗</a>
+          </div>
+        </div>
+
+        <aside class="stats-panel" aria-label="Ecosystem statistics">
+          <div class="stat-card">
+            <span class="stat-label">Core Stars</span>
+            <strong class="stat-value" id="stat-stars">—</strong>
+            <span class="stat-meta" id="stat-forks">vercel-labs/zerolang</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Verified Repos</span>
+            <strong class="stat-value" id="stat-repos">—</strong>
+            <span class="stat-meta" id="stat-community">community projects</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Catalog Routines</span>
+            <strong class="stat-value" id="stat-routines">—</strong>
+            <span class="stat-meta" id="stat-domains">across 25 domains</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">.hex Files</span>
+            <strong class="stat-value" id="stat-hex">—</strong>
+            <span class="stat-meta" id="stat-examples">raw machine code</span>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Interactive Hex / CLI Preview -->
+      <div class="shell code-preview-wrap">
+        <div class="code-card">
+          <div class="code-tabs" role="tablist" aria-label="Sample zerolang snippets">
+            <button type="button" class="code-tab active" role="tab" aria-selected="true" data-snippet="dirname">dirname.hex (586 B)</button>
+            <button type="button" class="code-tab" role="tab" aria-selected="false" data-snippet="workflow">zero pack &amp; verify</button>
+            <button type="button" class="code-tab" role="tab" aria-selected="false" data-snippet="mcp">zero mcp config</button>
+            <div class="code-tab-spacer"></div>
+            <button type="button" id="copy-snippet-btn" class="copy-btn-inline">Copy snippet</button>
+          </div>
+          <pre class="code-block" role="region" aria-label="zerolang snippet preview" tabindex="0"><code id="code-snippet" class="mono"></code></pre>
+          <div class="code-foot">
+            <span id="code-caption" class="mono">Static PIE ELF64 · 176 B header + 410 B x86-64 code · zero compiler</span>
+            <a id="code-source-link" href="https://github.com/vercel-labs/zerolang/blob/main/examples/dirname/src/x86_64/dirname.hex" target="_blank" rel="noopener">View on GitHub ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Spotlight -->
+    <section id="spotlight" class="section shell">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Editors&rsquo; Picks</p>
+          <h2>Featured Spotlight</h2>
+        </div>
+        <p class="section-note">Standout community repos, verified catalog domains, standalone <code>.hex</code> demos, and core toolchain subsystems.</p>
+      </div>
+      <div id="spotlight-grid" class="spotlight-grid" aria-live="off"></div>
+    </section>
+
+    <!-- Ecosystem Breakdown -->
+    <section id="ecosystem" class="section shell">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Measured from GitHub Tree</p>
+          <h2>Inside vercel-labs/zerolang</h2>
+        </div>
+        <p class="section-note">Exact file counts, routine counts, and byte sizes across the repository.</p>
+      </div>
+
+      <div class="charts-grid">
+        <article class="chart-card">
+          <div class="chart-head">
+            <div>
+              <p class="eyebrow">Repository Architecture</p>
+              <h3>Codebase Size by Subsystem</h3>
+            </div>
+            <span class="chart-stat mono" id="chart-subsystems-total">—</span>
+          </div>
+          <div id="breakdown-subsystems" class="bar-list"></div>
+        </article>
+
+        <article class="chart-card">
+          <div class="chart-head">
+            <div>
+              <p class="eyebrow">catalog/*</p>
+              <h3>Top Verified Routine Domains</h3>
+            </div>
+            <span class="chart-stat mono">by routine count</span>
+          </div>
+          <div id="chart-top-catalog" class="chart-host" role="img" aria-label="Bar chart of top zerolang catalog domains by routine count"></div>
+        </article>
+      </div>
+
+      <div class="breakdown-grid">
+        <article class="chart-card">
+          <div class="chart-head">
+            <div>
+              <p class="eyebrow">Interactive Filter</p>
+              <h3>Explore by Category</h3>
+            </div>
+            <span class="chart-stat mono">Click to filter</span>
+          </div>
+          <div id="breakdown-categories" class="bar-list"></div>
+        </article>
+
+        <article class="chart-card">
+          <div class="chart-head">
+            <div>
+              <p class="eyebrow">Safety &amp; Verification</p>
+              <h3>Targets &amp; 7 MCP Tools</h3>
+            </div>
+            <span class="chart-stat mono">fail-closed verifier</span>
+          </div>
+          <div class="kernel-pills" aria-label="Supported targets">
+            <span class="k-pill mono">linux-x86_64</span>
+            <span class="k-pill mono">linux-aarch64</span>
+            <span class="k-pill mono">wasm32-core</span>
+            <span class="k-pill mono">wasm32-wasi</span>
+            <span class="k-pill mono">wasm32-browser</span>
+            <span class="k-pill mono">wasm64-core</span>
+            <span class="k-pill mono">wasm64-browser</span>
+          </div>
+          <ul class="spec-quick-list">
+            <li><a href="https://zerolang.ai/docs/cli/mcp" target="_blank" rel="noopener"><span class="mono spec-num">01</span> <code>zero_verify</code> — dual-decoder &amp; CFG check</a></li>
+            <li><a href="https://zerolang.ai/docs/cli/mcp" target="_blank" rel="noopener"><span class="mono spec-num">02</span> <code>zero_prove</code> — formal SMT proof check</a></li>
+            <li><a href="https://zerolang.ai/docs/cli/mcp" target="_blank" rel="noopener"><span class="mono spec-num">03</span> <code>zero_test</code> — differential CLI test runner</a></li>
+            <li><a href="https://zerolang.ai/docs/cli/mcp" target="_blank" rel="noopener"><span class="mono spec-num">04</span> <code>zero_lint</code> — policy &amp; hex formatting lint</a></li>
+            <li><a href="https://zerolang.ai/docs/cli/mcp" target="_blank" rel="noopener"><span class="mono spec-num">05</span> <code>zero_offset_propose</code> — safe offset proposals</a></li>
+            <li><a href="https://zerolang.ai/docs/cli/mcp" target="_blank" rel="noopener"><span class="mono spec-num">06</span> <code>zero_hex_index_search</code> — search hex index</a></li>
+            <li><a href="https://zerolang.ai/docs/cli/mcp" target="_blank" rel="noopener"><span class="mono spec-num">07</span> <code>zero_hex_index_slice</code> — inspect byte ranges</a></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Verified Repositories -->
+    <section id="repos" class="section shell">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">GitHub Ecosystem</p>
+          <h2>Verified Repositories</h2>
+        </div>
+        <p class="section-note">Core toolchain plus community repos built for <code>vercel-labs/zerolang</code> (unrelated languages excluded).</p>
+      </div>
+      <div id="repos-grid" class="official-grid"></div>
+    </section>
+
+    <!-- Directory -->
+    <section id="directory" class="section shell">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Complete Index</p>
+          <h2>Ecosystem Directory</h2>
+        </div>
+        <p class="section-note">Browse repositories, core modules, 25 catalog domains, 27 standalone <code>.hex</code> examples, and official docs.</p>
+      </div>
+
+      <search class="controls-bar" aria-label="Filter and sort zerolang ecosystem entries">
+        <div class="search-row">
+          <div class="search-field">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="search" id="search-input" placeholder="Search repos, catalog, examples, wasm… (/)" autocomplete="off" aria-label="Search ecosystem">
+            <button type="button" id="search-clear" class="clear-btn" hidden aria-label="Clear search">&times;</button>
+          </div>
+
+          <div class="segmented" role="group" aria-label="Scope">
+            <button type="button" class="seg-btn active" data-scope="all" aria-pressed="true">All <span id="scope-all-count" class="seg-count"></span></button>
+            <button type="button" class="seg-btn" data-scope="repo" aria-pressed="false">Repos</button>
+            <button type="button" class="seg-btn" data-scope="catalog" aria-pressed="false">Catalog</button>
+            <button type="button" class="seg-btn" data-scope="example" aria-pressed="false">Examples</button>
+          </div>
+
+          <div class="sort-wrap">
+            <label for="sort-select" class="sr-only">Sort entries</label>
+            <select id="sort-select" name="sort" aria-label="Sort entries">
+              <option value="relevance">Sort: Recommended</option>
+              <option value="stars">Sort: Most Stars</option>
+              <option value="routines">Sort: Most Routines</option>
+              <option value="bytes">Sort: Largest Size</option>
+              <option value="name">Sort: Name A–Z</option>
+            </select>
+          </div>
+
+          <div class="view-toggle" role="group" aria-label="Layout">
+            <button type="button" class="icon-btn view-btn active" data-view="grid" aria-pressed="true" aria-label="Grid view">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+            </button>
+            <button type="button" class="icon-btn view-btn" data-view="table" aria-pressed="false" aria-label="Table view">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div id="category-pills" class="category-pills" role="group" aria-label="Filter by category"></div>
+
+        <div class="quick-row">
+          <div class="quick-pills" role="group" aria-label="Quick filters">
+            <button type="button" class="q-pill active" data-quick="all" aria-pressed="true">Any</button>
+            <button type="button" class="q-pill" data-quick="featured" aria-pressed="false">Featured</button>
+            <button type="button" class="q-pill" data-quick="community" aria-pressed="false">Community Only</button>
+            <button type="button" class="q-pill" data-quick="wasm" aria-pressed="false">WebAssembly</button>
+          </div>
+          <button type="button" id="surprise-btn" class="btn btn-secondary btn-sm">Surprise me ↗</button>
+        </div>
+      </search>
+
+      <div class="results-meta">
+        <p id="results-count" role="status" aria-live="polite" class="results-label">Loading ecosystem…</p>
+        <button type="button" id="reset-filters" class="link-btn" hidden>Reset filters</button>
+      </div>
+
+      <div id="repo-grid" class="repo-grid"></div>
+
+      <div id="repo-table-wrap" class="table-wrap" hidden>
+        <table class="repo-table">
+          <thead>
+            <tr>
+              <th scope="col">Project / Module</th>
+              <th scope="col">Kind</th>
+              <th scope="col">Category</th>
+              <th scope="col" class="num">Routines / .hex</th>
+              <th scope="col" class="num">Size</th>
+              <th scope="col" class="num">Stars</th>
+            </tr>
+          </thead>
+          <tbody id="repo-table-body"></tbody>
+        </table>
+      </div>
+
+      <div id="empty-state" class="empty-state" hidden>
+        <h3>No matching entries</h3>
+        <p>Try a broader keyword, switch scope to <strong>All</strong>, or clear your category filter.</p>
+        <button type="button" class="btn btn-secondary" id="empty-reset">Reset all filters</button>
+      </div>
+
+      <div class="load-more-wrap" id="load-more-wrap" hidden>
+        <button type="button" id="load-more-btn" class="btn btn-secondary">Load more entries</button>
+      </div>
+    </section>
+
+    <!-- Submit / Badge CTA -->
+    <section id="submit" class="section shell">
+      <div class="submit-banner">
+        <div class="submit-copy">
+          <p class="eyebrow">Open Community Index</p>
+          <h2>Built something with <span class="text-gradient">zerolang</span>?</h2>
+          <p>Add the <code>zerolang</code> topic to your GitHub repo for automatic daily discovery at <code>06:00 UTC</code>, or submit directly for Featured Spotlight review.</p>
+          <div class="submit-actions">
+            <a href="https://github.com/TechDev009/awesome-zerolang/issues/new?template=submit-project.yml" target="_blank" rel="noopener" class="btn btn-primary">Submit your repo</a>
+            <button type="button" class="btn btn-secondary copy-btn" data-copy="[![Listed in Awesome Zerolang](https://img.shields.io/badge/Listed%20in-Awesome%20Zerolang-059669?style=flat-square)](https://techdev009.github.io/awesome-zerolang/)">
+              <span>Copy README badge</span>
+              <span class="copy-hint">MD</span>
+            </button>
+          </div>
+        </div>
+        <div class="badge-preview" aria-hidden="true">
+          <span class="bp-label mono">Your project badge</span>
+          <div class="bp-pill">
+            <span class="bp-left">Listed in</span>
+            <span class="bp-right">Awesome Zerolang</span>
+          </div>
+          <span class="bp-sub mono">Auto-synced · Free · MIT</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div>
+        <p class="footer-title">Awesome Zerolang</p>
+        <p class="footer-sub">Independent community catalog for Vercel Labs&rsquo; <a href="https://github.com/vercel-labs/zerolang" target="_blank" rel="noopener">zerolang</a>. Not officially affiliated with Vercel.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/TechDev009/awesome-zerolang/issues/new?template=submit-project.yml" target="_blank" rel="noopener">Submit repo</a>
+        <a href="https://zerolang.ai/docs" target="_blank" rel="noopener">Docs</a>
+        <a href="https://zerolang.ai" target="_blank" rel="noopener">zerolang.ai</a>
+        <a href="https://github.com/vercel-labs/zerolang" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Native Modal Dialog for Details & Share Card Kit -->
+  <dialog id="repo-dialog" class="repo-dialog repo-dialog-wide" closedby="any" aria-labelledby="dialog-title">
+    <div class="dialog-inner">
+      <div class="dialog-head">
+        <div>
+          <p class="dialog-owner mono" id="dialog-owner"></p>
+          <h2 id="dialog-title" class="dialog-title"></h2>
+        </div>
+        <form method="dialog">
+          <button type="submit" class="icon-btn dialog-close" aria-label="Close details">&times;</button>
+        </form>
+      </div>
+
+      <div class="dialog-split">
+        <div class="share-pane">
+          <div class="share-canvas-wrap">
+            <canvas id="share-canvas" width="1200" height="630" aria-label="Shareable social card preview"></canvas>
+          </div>
+          <div class="persona-toggle" role="group" aria-label="Post perspective">
+            <button type="button" class="persona-btn active" data-persona="sharer" aria-pressed="true">I&rsquo;m sharing it</button>
+            <button type="button" class="persona-btn" data-persona="creator" aria-pressed="false">I built this</button>
+          </div>
+          <label for="share-text" class="sr-only">Draft X post text</label>
+          <textarea id="share-text" class="share-textarea" rows="3"></textarea>
+          <div class="share-actions">
+            <a id="share-x-btn" href="#" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Post on X ↗</a>
+            <button type="button" id="share-copy-img" class="btn btn-secondary btn-sm">Copy image</button>
+            <button type="button" id="share-dl-img" class="btn btn-secondary btn-sm">Save PNG</button>
+            <button type="button" id="share-copy-link" class="btn btn-ghost btn-sm">Copy link</button>
+          </div>
+        </div>
+
+        <div class="details-pane">
+          <p id="dialog-desc" class="dialog-desc"></p>
+          <div class="dialog-badges" id="dialog-badges"></div>
+          <dl class="dialog-metrics" id="dialog-metrics"></dl>
+
+          <div class="dialog-cmd-box" id="dialog-cmd-box">
+            <div class="cmd-head">
+              <span class="mono" id="dialog-cmd-label">Command</span>
+              <button type="button" class="copy-btn-inline" id="dialog-copy-cmd">Copy</button>
+            </div>
+            <pre role="region" aria-label="Command" tabindex="0"><code id="dialog-cmd" class="mono"></code></pre>
+          </div>
+
+          <div class="dialog-actions">
+            <a id="dialog-gh-link" href="#" target="_blank" rel="noopener" class="btn btn-primary">Open on GitHub ↗</a>
+            <a id="dialog-home-link" href="#" target="_blank" rel="noopener" class="btn btn-secondary" hidden>Website ↗</a>
+            <form method="dialog" class="dialog-done-form">
+              <button type="submit" class="btn btn-ghost">Close</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+name: Submit a Zerolang Project
+description: Suggest an open-source repository built with Vercel Labs' zerolang to be added to Awesome Zerolang and the interactive directory.
+title: "[Submit]: owner/repo"
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing your **zerolang** project! Fill out the details below and we'll review it for the Awesome Zerolang index and interactive website.
+        *(Note: this index tracks [vercel-labs/zerolang](https://github.com/vercel-labs/zerolang), the toolchain for agent-written machine code.)*
+  - type: input
+    id: repo_url
+    attributes:
+      label: GitHub Repository URL
+      description: Full URL to the public repository.
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Short Description
+      description: One concise sentence describing what it does. Keep it clear and factual.
+      placeholder: Verified WebAssembly input validators authored in raw hex with zerolang.
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      description: Which section fits your project best?
+      options:
+        - Official & Core
+        - Community Projects
+        - Catalog Routines
+        - Examples & Coreutils
+        - Benchmarks & Evals
+        - Skills & Tooling
+        - Docs & References
+    validations:
+      required: true
+  - type: input
+    id: homepage
+    attributes:
+      label: Website / Demo URL (optional)
+      placeholder: https://example.com
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Quick Checklist
+      options:
+        - label: This project is built with or directly supports `vercel-labs/zerolang` (`zerolang.ai`).
+          required: true
+        - label: The repository is public and has a README describing how to run or use it.
+          required: true
+        - label: "(Optional) I added the `zerolang` topic to my GitHub repository for automatic discovery."
+          required: false
