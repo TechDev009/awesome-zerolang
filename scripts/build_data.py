@@ -47,6 +47,11 @@ CATEGORY_ORDER = [
 
 # Hand-verified community repos specifically for vercel-labs/zerolang
 VERIFIED_COMMUNITY: dict[str, dict[str, Any]] = {
+    "techdev009/zero-regex": {
+        "category": "Community Projects",
+        "tags": ["wasm", "regex", "redos", "verified", "community"],
+        "featured": True,
+    },
     "bedda-tech/zero-guard": {
         "category": "Community Projects",
         "tags": ["wasm", "validators", "security", "community"],
