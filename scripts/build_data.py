@@ -49,7 +49,27 @@ CATEGORY_ORDER = [
 VERIFIED_COMMUNITY: dict[str, dict[str, Any]] = {
     "techdev009/zero-regex": {
         "category": "Community Projects",
-        "tags": ["wasm", "regex", "redos", "verified", "community"],
+        "tags": ["wasm", "regex", "redos", "simd", "verified", "community"],
+        "featured": True,
+    },
+    "techdev009/zero-csv": {
+        "category": "Community Projects",
+        "tags": ["wasm", "csv", "simd", "security", "verified", "community"],
+        "featured": True,
+    },
+    "techdev009/zero-url": {
+        "category": "Community Projects",
+        "tags": ["wasm", "url", "ssrf", "security", "verified", "community"],
+        "featured": True,
+    },
+    "techdev009/zero-jwt": {
+        "category": "Community Projects",
+        "tags": ["wasm", "jwt", "hmac", "sha256", "security", "verified", "community"],
+        "featured": True,
+    },
+    "techdev009/zero-verify-action": {
+        "category": "Skills & Tooling",
+        "tags": ["github-action", "ci", "verification", "receipt", "community"],
         "featured": True,
     },
     "bedda-tech/zero-guard": {
