@@ -8,7 +8,7 @@
 
 [![Live Website](https://img.shields.io/badge/Live%20Website-Explore%20Directory-059669?style=for-the-badge&logo=githubpages&logoColor=white)](https://techdev009.github.io/awesome-zerolang/) [![Submit a Repo](https://img.shields.io/badge/Submit%20a%20Repo-Get%20Listed-09090b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TechDev009/awesome-zerolang/issues/new?template=submit-project.yml)
 
-![Core Stars](https://img.shields.io/badge/core%20stars-6,113-059669?style=flat-square) ![Community Repos](https://img.shields.io/badge/community%20repos-20-10b981?style=flat-square) ![Catalog Routines](https://img.shields.io/badge/catalog-472-18181b?style=flat-square) ![Hex Files](https://img.shields.io/badge/.hex%20files-1660-27272a?style=flat-square) ![Release](https://img.shields.io/badge/release-v0.20.0-3f3f46?style=flat-square) ![License](https://img.shields.io/badge/license-MIT-52525b?style=flat-square)
+![Core Stars](https://img.shields.io/badge/core%20stars-6,117-059669?style=flat-square) ![Community Repos](https://img.shields.io/badge/community%20repos-20-10b981?style=flat-square) ![Catalog Routines](https://img.shields.io/badge/catalog-472-18181b?style=flat-square) ![Hex Files](https://img.shields.io/badge/.hex%20files-1888-27272a?style=flat-square) ![Release](https://img.shields.io/badge/release-v0.20.0-3f3f46?style=flat-square) ![License](https://img.shields.io/badge/license-MIT-52525b?style=flat-square)
 
 [**Browse Website**](https://techdev009.github.io/awesome-zerolang/) · [Featured](#featured-spotlight) · [Categories](#contents) · [Install](#installation) · [Official Docs](https://zerolang.ai/docs) · [Core Repo](https://github.com/vercel-labs/zerolang)
 
@@ -22,7 +22,7 @@
 
 | Core Stars | Verified Repos | Catalog Routines | `.hex` Files | Examples | Release |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **6,113** | **21** | **472** | **1660** | **27** | **`v0.20.0`** |
+| **6,117** | **21** | **472** | **1888** | **27** | **`v0.20.0`** |
 
 ## Installation
 
@@ -36,15 +36,15 @@ zero pack --file examples/dirname/src/x86_64/dirname.hex --out ./dirname --execu
 
 | Project / Module | Category | Kind | Metric | Description |
 |---|---|---|---:|---|
-| **[zerolang](https://github.com/vercel-labs/zerolang)** `official` | Official & Core | `repo` | ★ 6,113 | The toolchain for agent-written machine code — write x86-64, AArch64, or WebAssembly bytes directly and verify them without compiling or assembling. |
+| **[zerolang](https://github.com/vercel-labs/zerolang)** `official` | Official & Core | `repo` | ★ 6,117 | The toolchain for agent-written machine code — write x86-64, AArch64, or WebAssembly bytes directly and verify them without compiling or assembling. |
 | **[zero-guard](https://github.com/bedda-tech/zero-guard)** | Community Projects | `repo` | ★ 2 | Input validators that cannot hang your server: verified WebAssembly written by an agent with zerolang |
+| **[zero-csv](https://github.com/TechDev009/zero-csv)** | Community Projects | `repo` | ★ 1 | 64B v128 SIMD RFC 4180 CSV parser in verified zerolang WebAssembly (2.3 KB, zero imports, 456 MB/s, formula-injection guard) |
+| **[zero-regex](https://github.com/TechDev009/zero-regex)** | Community Projects | `repo` | ★ 1 | Guaranteed-linear, ReDoS-proof 2.8 KB WebAssembly regex engine with 64B v128 SIMD + interior anchors, verified by zerolang (4.7x-136x faster than JS on 156 KB full scans) |
 | **[zero-skills](https://github.com/HKTITAN/zero-skills)** | Skills & Tooling | `repo` | ★ 1 | Community agent pattern skills for Zero (zerolang.ai) — CLI, file I/O, fix-loop, shapes, errors. Evaluated with zero-agent-bench. |
+| **[zero-url](https://github.com/TechDev009/zero-url)** | Community Projects | `repo` | ★ 1 | Hardened anti-SSRF RFC 3986 URL parser & IPv4/IPv6 classifier in verified zerolang WebAssembly (3.1 KB, zero imports, 1.4x faster than new URL()) |
+| **[zero-verify-action](https://github.com/TechDev009/zero-verify-action)** | Skills & Tooling | `repo` | ★ 1 | Reusable GitHub Action enforcing all 6 zerolang WebAssembly verification gates and emitting machine-readable receipt.json |
 | **[zero-agent-bench](https://github.com/HKTITAN/zero-agent-bench)** | Benchmarks & Evals | `repo` | ★ 0 | Benchmark frontier LLMs on Zero (zerolang.ai) vs Python — pass rate, fix-loop attempts, diagnostic codes. |
-| **[zero-csv](https://github.com/TechDev009/zero-csv)** | Community Projects | `repo` | ★ 0 | 64B v128 SIMD RFC 4180 CSV parser in verified zerolang WebAssembly (2.3 KB, zero imports, 456 MB/s, formula-injection guard) |
 | **[zero-jwt](https://github.com/TechDev009/zero-jwt)** | Community Projects | `repo` | ★ 0 | Pure verified zerolang WebAssembly HS256 JWT verifier & HMAC-SHA256 (3.1 KB, zero imports, constant-time, 208k tokens/s) |
-| **[zero-regex](https://github.com/TechDev009/zero-regex)** | Community Projects | `repo` | ★ 0 | Guaranteed-linear, ReDoS-proof 2.8 KB WebAssembly regex engine with 64B v128 SIMD + interior anchors, verified by zerolang (4.7x-136x faster than JS on 156 KB full scans) |
-| **[zero-url](https://github.com/TechDev009/zero-url)** | Community Projects | `repo` | ★ 0 | Hardened anti-SSRF RFC 3986 URL parser & IPv4/IPv6 classifier in verified zerolang WebAssembly (3.1 KB, zero imports, 1.4x faster than new URL()) |
-| **[zero-verify-action](https://github.com/TechDev009/zero-verify-action)** | Skills & Tooling | `repo` | ★ 0 | Reusable GitHub Action enforcing all 6 zerolang WebAssembly verification gates and emitting machine-readable receipt.json |
 | **[zerolang-benchmark](https://github.com/QuimBF/zerolang-benchmark)** | Benchmarks & Evals | `repo` | ★ 0 | Test of the zerolang toolchain (Vercel Labs) with a benchmark: graph and sort algorithms in C vs hand-written x86-64 bytes |
 | **[zerolang-coreutils](https://github.com/richardanaya/zerolang-coreutils)** | Examples & Coreutils | `repo` | ★ 0 | GNU/POSIX coreutils implemented in ZeroLang, verified against official coreutils test suites and benchmarked against GNU coreutils and Rust uutils/coreutils. |
 | **[zerolang-demos](https://github.com/narmi924/zerolang-demos)** | Community Projects | `repo` | ★ 0 | Interactive experiments with hand-written WebAssembly, verified with Zerolang. |
@@ -61,7 +61,7 @@ zero pack --file examples/dirname/src/x86_64/dirname.hex --out ./dirname --execu
 
 ## Official & Core
 
-- **[zerolang](https://github.com/vercel-labs/zerolang)** `official` — The toolchain for agent-written machine code — write x86-64, AArch64, or WebAssembly bytes directly and verify them without compiling or assembling. · ★ 6,113 · `1660 .hex`
+- **[zerolang](https://github.com/vercel-labs/zerolang)** `official` — The toolchain for agent-written machine code — write x86-64, AArch64, or WebAssembly bytes directly and verify them without compiling or assembling. · ★ 6,117 · `1888 .hex`
 - **[native/guest-exec & xoracle](https://github.com/vercel-labs/zerolang/tree/main/native)** `official` — Linux namespace + Landlock + seccomp-bpf + ptrace sandbox runner (guest-exec) and differential execution oracle. · `16 files`
 - **[src/mcp (7-Tool MCP Server)](https://github.com/vercel-labs/zerolang/tree/main/src/mcp)** `official` — Read-only stdio JSON-RPC MCP server exposing zero_verify, zero_prove, zero_test, zero_lint, zero_offset_propose, and hex index tools. · `3 files`
 - **[src/verify (Dual-Decoder Verifier)](https://github.com/vercel-labs/zerolang/tree/main/src/verify)** `official` — Fail-closed CFG, dominators, loop termination, stack/register invariants, memory bounds, alignment, and syscall allowlist verification. · `64 files`
@@ -72,10 +72,10 @@ zero pack --file examples/dirname/src/x86_64/dirname.hex --out ./dirname --execu
 ## Community Projects
 
 - **[zero-guard](https://github.com/bedda-tech/zero-guard)** — Input validators that cannot hang your server: verified WebAssembly written by an agent with zerolang · ★ 2
-- **[zero-csv](https://github.com/TechDev009/zero-csv)** — 64B v128 SIMD RFC 4180 CSV parser in verified zerolang WebAssembly (2.3 KB, zero imports, 456 MB/s, formula-injection guard)
+- **[zero-csv](https://github.com/TechDev009/zero-csv)** — 64B v128 SIMD RFC 4180 CSV parser in verified zerolang WebAssembly (2.3 KB, zero imports, 456 MB/s, formula-injection guard) · ★ 1
+- **[zero-regex](https://github.com/TechDev009/zero-regex)** — Guaranteed-linear, ReDoS-proof 2.8 KB WebAssembly regex engine with 64B v128 SIMD + interior anchors, verified by zerolang (4.7x-136x faster than JS on 156 KB full scans) · ★ 1
+- **[zero-url](https://github.com/TechDev009/zero-url)** — Hardened anti-SSRF RFC 3986 URL parser & IPv4/IPv6 classifier in verified zerolang WebAssembly (3.1 KB, zero imports, 1.4x faster than new URL()) · ★ 1
 - **[zero-jwt](https://github.com/TechDev009/zero-jwt)** — Pure verified zerolang WebAssembly HS256 JWT verifier & HMAC-SHA256 (3.1 KB, zero imports, constant-time, 208k tokens/s)
-- **[zero-regex](https://github.com/TechDev009/zero-regex)** — Guaranteed-linear, ReDoS-proof 2.8 KB WebAssembly regex engine with 64B v128 SIMD + interior anchors, verified by zerolang (4.7x-136x faster than JS on 156 KB full scans)
-- **[zero-url](https://github.com/TechDev009/zero-url)** — Hardened anti-SSRF RFC 3986 URL parser & IPv4/IPv6 classifier in verified zerolang WebAssembly (3.1 KB, zero imports, 1.4x faster than new URL())
 - **[zerolang-demos](https://github.com/narmi924/zerolang-demos)** — Interactive experiments with hand-written WebAssembly, verified with Zerolang.
 - **[zerolang-mcp-server](https://github.com/richardanaya/zerolang-mcp-server)** — MCP server built strictly with ZeroLang tooling (Linux x86_64) — bottleneck discovery experiment
 - **[grove](https://github.com/AgentsORG/grove)** — Source control for people and agents, with one graph underneath. Git-compatible. Built on Zero. · ★ 6
@@ -156,7 +156,7 @@ zero pack --file examples/dirname/src/x86_64/dirname.hex --out ./dirname --execu
 ## Skills & Tooling
 
 - **[zero-skills](https://github.com/HKTITAN/zero-skills)** — Community agent pattern skills for Zero (zerolang.ai) — CLI, file I/O, fix-loop, shapes, errors. Evaluated with zero-agent-bench. · ★ 1
-- **[zero-verify-action](https://github.com/TechDev009/zero-verify-action)** — Reusable GitHub Action enforcing all 6 zerolang WebAssembly verification gates and emitting machine-readable receipt.json
+- **[zero-verify-action](https://github.com/TechDev009/zero-verify-action)** — Reusable GitHub Action enforcing all 6 zerolang WebAssembly verification gates and emitting machine-readable receipt.json · ★ 1
 - **[skills/zerolang (Official Skill)](https://github.com/vercel-labs/zerolang/tree/main/skills/zerolang)** `official` — Official agent skill teaching LLMs how to author, pack, verify, and debug raw machine code with zero. · `10 files`
 - **[packages/zerolang-test](https://github.com/vercel-labs/zerolang/tree/main/packages/zerolang-test)** `official` — Reusable test runner package for validating zerolang projects and differential CLI suites. · `3 files`
 - **[packages/zl-emu](https://github.com/vercel-labs/zerolang/tree/main/packages/zl-emu)** `official` — Standalone emulator package used for cross-platform machine-code execution. · `14 files`
