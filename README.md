@@ -8,7 +8,7 @@
 
 [![Live Website](https://img.shields.io/badge/Live%20Website-Explore%20Directory-059669?style=for-the-badge&logo=githubpages&logoColor=white)](https://techdev009.github.io/awesome-zerolang/) [![Submit a Repo](https://img.shields.io/badge/Submit%20a%20Repo-Get%20Listed-09090b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TechDev009/awesome-zerolang/issues/new?template=submit-project.yml)
 
-![Core Stars](https://img.shields.io/badge/core%20stars-6,117-059669?style=flat-square) ![Community Repos](https://img.shields.io/badge/community%20repos-20-10b981?style=flat-square) ![Catalog Routines](https://img.shields.io/badge/catalog-472-18181b?style=flat-square) ![Hex Files](https://img.shields.io/badge/.hex%20files-1888-27272a?style=flat-square) ![Release](https://img.shields.io/badge/release-v0.20.0-3f3f46?style=flat-square) ![License](https://img.shields.io/badge/license-MIT-52525b?style=flat-square)
+![Core Stars](https://img.shields.io/badge/core%20stars-6,137-059669?style=flat-square) ![Community Repos](https://img.shields.io/badge/community%20repos-20-10b981?style=flat-square) ![Catalog Routines](https://img.shields.io/badge/catalog-503-18181b?style=flat-square) ![Hex Files](https://img.shields.io/badge/.hex%20files-2288-27272a?style=flat-square) ![Release](https://img.shields.io/badge/release-v0.20.0-3f3f46?style=flat-square) ![License](https://img.shields.io/badge/license-MIT-52525b?style=flat-square)
 
 [**Browse Website**](https://techdev009.github.io/awesome-zerolang/) · [Featured](#featured-spotlight) · [Categories](#contents) · [Install](#installation) · [Official Docs](https://zerolang.ai/docs) · [Core Repo](https://github.com/vercel-labs/zerolang)
 
@@ -22,7 +22,7 @@
 
 | Core Stars | Verified Repos | Catalog Routines | `.hex` Files | Examples | Release |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **6,117** | **21** | **472** | **1888** | **27** | **`v0.20.0`** |
+| **6,137** | **21** | **503** | **2288** | **27** | **`v0.20.0`** |
 
 ## Installation
 
@@ -36,7 +36,7 @@ zero pack --file examples/dirname/src/x86_64/dirname.hex --out ./dirname --execu
 
 | Project / Module | Category | Kind | Metric | Description |
 |---|---|---|---:|---|
-| **[zerolang](https://github.com/vercel-labs/zerolang)** `official` | Official & Core | `repo` | ★ 6,117 | The toolchain for agent-written machine code — write x86-64, AArch64, or WebAssembly bytes directly and verify them without compiling or assembling. |
+| **[zerolang](https://github.com/vercel-labs/zerolang)** `official` | Official & Core | `repo` | ★ 6,137 | The toolchain for agent-written machine code — write x86-64, AArch64, or WebAssembly bytes directly and verify them without compiling or assembling. |
 | **[zero-guard](https://github.com/bedda-tech/zero-guard)** | Community Projects | `repo` | ★ 2 | Input validators that cannot hang your server: verified WebAssembly written by an agent with zerolang |
 | **[zero-csv](https://github.com/TechDev009/zero-csv)** | Community Projects | `repo` | ★ 1 | 64B v128 SIMD RFC 4180 CSV parser in verified zerolang WebAssembly (2.3 KB, zero imports, 456 MB/s, formula-injection guard) |
 | **[zero-regex](https://github.com/TechDev009/zero-regex)** | Community Projects | `repo` | ★ 1 | Guaranteed-linear, ReDoS-proof 2.8 KB WebAssembly regex engine with 64B v128 SIMD + interior anchors, verified by zerolang (4.7x-136x faster than JS on 156 KB full scans) |
@@ -51,9 +51,9 @@ zero pack --file examples/dirname/src/x86_64/dirname.hex --out ./dirname --execu
 | **[zerolang-examples](https://github.com/PandelisZ/zerolang-examples)** | Examples & Coreutils | `repo` | ★ 0 | Ten medium-complexity CLI tools written in zerolang (grep, wc, bc, sort, cut, tr, base, factor, uniq, stats) — a corpus for LLM code-editing experiments. |
 | **[zerolang-mcp-server](https://github.com/richardanaya/zerolang-mcp-server)** | Community Projects | `repo` | ★ 0 | MCP server built strictly with ZeroLang tooling (Linux x86_64) — bottleneck discovery experiment |
 | **[zerolang-wasm-bench](https://github.com/Menny1337/zerolang-wasm-bench)** | Benchmarks & Evals | `repo` | ★ 0 | Standalone browser benchmark: TypeScript vs Rust WASM vs Zerolang v0.18.0 |
+| **[catalog/compress](https://github.com/vercel-labs/zerolang/tree/main/catalog/compress)** `official` | Catalog Routines | `catalog` | 22 routines | Low-level compression and decompression routines verified against test fixtures. |
 | **[catalog/core](https://github.com/vercel-labs/zerolang/tree/main/catalog/core)** `official` | Catalog Routines | `catalog` | 22 routines | Fundamental scalar, bitwise, comparison, and control-flow machine-code routines. |
 | **[catalog/crypto](https://github.com/vercel-labs/zerolang/tree/main/catalog/crypto)** `official` | Catalog Routines | `catalog` | 22 routines | Verified hashing, constant-time compare, and cryptographic primitives. |
-| **[catalog/wasm](https://github.com/vercel-labs/zerolang/tree/main/catalog/wasm)** `official` | Catalog Routines | `catalog` | 21 routines | Verified WebAssembly helper routines targeting wasm32/wasm64 profiles. |
 
 ## Contents
 
@@ -61,13 +61,13 @@ zero pack --file examples/dirname/src/x86_64/dirname.hex --out ./dirname --execu
 
 ## Official & Core
 
-- **[zerolang](https://github.com/vercel-labs/zerolang)** `official` — The toolchain for agent-written machine code — write x86-64, AArch64, or WebAssembly bytes directly and verify them without compiling or assembling. · ★ 6,117 · `1888 .hex`
-- **[native/guest-exec & xoracle](https://github.com/vercel-labs/zerolang/tree/main/native)** `official` — Linux namespace + Landlock + seccomp-bpf + ptrace sandbox runner (guest-exec) and differential execution oracle. · `16 files`
+- **[zerolang](https://github.com/vercel-labs/zerolang)** `official` — The toolchain for agent-written machine code — write x86-64, AArch64, or WebAssembly bytes directly and verify them without compiling or assembling. · ★ 6,137 · `2288 .hex`
+- **[native/guest-exec & xoracle](https://github.com/vercel-labs/zerolang/tree/main/native)** `official` — Linux namespace + Landlock + seccomp-bpf + ptrace sandbox runner (guest-exec) and differential execution oracle. · `18 files`
 - **[src/mcp (7-Tool MCP Server)](https://github.com/vercel-labs/zerolang/tree/main/src/mcp)** `official` — Read-only stdio JSON-RPC MCP server exposing zero_verify, zero_prove, zero_test, zero_lint, zero_offset_propose, and hex index tools. · `3 files`
-- **[src/verify (Dual-Decoder Verifier)](https://github.com/vercel-labs/zerolang/tree/main/src/verify)** `official` — Fail-closed CFG, dominators, loop termination, stack/register invariants, memory bounds, alignment, and syscall allowlist verification. · `64 files`
+- **[src/verify (Dual-Decoder Verifier)](https://github.com/vercel-labs/zerolang/tree/main/src/verify)** `official` — Fail-closed CFG, dominators, loop termination, stack/register invariants, memory bounds, alignment, and syscall allowlist verification. · `68 files`
 - **[src/wasm (WASM Verifier & Interp)](https://github.com/vercel-labs/zerolang/tree/main/src/wasm)** `official` — Verifier and interpreter supporting 9 WebAssembly targets (wasm32/64 core, WASI, browser, and Threads). · `40 files`
 - **[src/arm64 (AArch64 Verifier & Emu)](https://github.com/vercel-labs/zerolang/tree/main/src/arm64)** `official` — Built-in AArch64 decoder, verifier (NEON, BTI/PAC, x18 ban), and cross-platform static ELF64 emulator. · `9 files`
-- **[src/experimental (Formal Prove)](https://github.com/vercel-labs/zerolang/tree/main/src/experimental)** `official` — Experimental spec-check, spec-eval, and parallel SMT proof runner with deterministic --rlimit and crosscheck solver. · `52 files`
+- **[src/experimental (Formal Prove)](https://github.com/vercel-labs/zerolang/tree/main/src/experimental)** `official` — Experimental spec-check, spec-eval, and parallel SMT proof runner with deterministic --rlimit and crosscheck solver. · `53 files`
 
 ## Community Projects
 
@@ -87,6 +87,7 @@ zero pack --file examples/dirname/src/x86_64/dirname.hex --out ./dirname --execu
 
 ## Catalog Routines
 
+- **[catalog/compress](https://github.com/vercel-labs/zerolang/tree/main/catalog/compress)** `official` — Low-level compression and decompression routines verified against test fixtures. · `22 routines` · `22 .hex`
 - **[catalog/core](https://github.com/vercel-labs/zerolang/tree/main/catalog/core)** `official` — Fundamental scalar, bitwise, comparison, and control-flow machine-code routines. · `22 routines` · `22 .hex`
 - **[catalog/crypto](https://github.com/vercel-labs/zerolang/tree/main/catalog/crypto)** `official` — Verified hashing, constant-time compare, and cryptographic primitives. · `22 routines` · `22 .hex`
 - **[catalog/wasm](https://github.com/vercel-labs/zerolang/tree/main/catalog/wasm)** `official` — Verified WebAssembly helper routines targeting wasm32/wasm64 profiles. · `21 routines` · `21 .hex`
@@ -95,12 +96,12 @@ zero pack --file examples/dirname/src/x86_64/dirname.hex --out ./dirname --execu
 - **[catalog/http](https://github.com/vercel-labs/zerolang/tree/main/catalog/http)** `official` — Verified HTTP request/response scanning and header parsing routines. · `17 routines` · `17 .hex`
 - **[catalog/json](https://github.com/vercel-labs/zerolang/tree/main/catalog/json)** `official` — Verified JSON scanning, tokenizing, and parsing routines in raw machine code. · `15 routines` · `15 .hex`
 - **[catalog/utf8](https://github.com/vercel-labs/zerolang/tree/main/catalog/utf8)** `official` — UTF-8 validation, codepoint counting, and boundary scanning routines. · `15 routines` · `15 .hex`
-- **[catalog/compress](https://github.com/vercel-labs/zerolang/tree/main/catalog/compress)** `official` — Low-level compression and decompression routines verified against test fixtures. · `12 routines` · `12 .hex`
 - **[catalog/math](https://github.com/vercel-labs/zerolang/tree/main/catalog/math)** `official` — Integer, fixed-point, and floating-point arithmetic routines across targets. · `41 routines` · `43 .hex`
 - **[catalog/cli](https://github.com/vercel-labs/zerolang/tree/main/catalog/cli)** `official` — CLI argument scanning, option splitting, and flag classification routines. · `34 routines` · `34 .hex`
 - **[catalog/codec](https://github.com/vercel-labs/zerolang/tree/main/catalog/codec)** `official` — Binary and text encoding/decoding routines for structured payloads. · `33 routines` · `33 .hex`
 - **[catalog/path](https://github.com/vercel-labs/zerolang/tree/main/catalog/path)** `official` — POSIX path normalization, splitting, and component extraction routines. · `33 routines` · `33 .hex`
 - **[catalog/time](https://github.com/vercel-labs/zerolang/tree/main/catalog/time)** `official` — Monotonic timestamp and duration calculation routines. · `31 routines` · `31 .hex`
+- **[catalog/img](https://github.com/vercel-labs/zerolang/tree/main/catalog/img)** `official` — Image buffer, pixel format, and raster manipulation routines. · `30 routines` · `33 .hex`
 - **[catalog/buf](https://github.com/vercel-labs/zerolang/tree/main/catalog/buf)** `official` — Bitset (`popcount`, `first_set`) and bounded buffer manipulation routines. · `23 routines` · `23 .hex`
 - **[catalog/str](https://github.com/vercel-labs/zerolang/tree/main/catalog/str)** `official` — Zero-dependency string scanning, matching, and comparison routines. · `21 routines` · `21 .hex`
 - **[catalog/sort](https://github.com/vercel-labs/zerolang/tree/main/catalog/sort)** `official` — In-place bounded sorting routines verified for termination and bounds. · `17 routines` · `17 .hex`
@@ -109,7 +110,6 @@ zero pack --file examples/dirname/src/x86_64/dirname.hex --out ./dirname --execu
 - **[catalog/shade](https://github.com/vercel-labs/zerolang/tree/main/catalog/shade)** `official` — Pixel/surface shading routines powering software rendering demos. · `11 routines` · `12 .hex`
 - **[catalog/arena](https://github.com/vercel-labs/zerolang/tree/main/catalog/arena)** `official` — Bump-arena allocator routines (`init`, `alloc`, `reset`) with checked bounds. · `11 routines` · `11 .hex`
 - **[catalog/mem](https://github.com/vercel-labs/zerolang/tree/main/catalog/mem)** `official` — Checked memory copy, fill, and compare routines with alignment guards. · `10 routines` · `10 .hex`
-- **[catalog/img](https://github.com/vercel-labs/zerolang/tree/main/catalog/img)** `official` — Image buffer, pixel format, and raster manipulation routines. · `9 routines` · `12 .hex`
 - **[catalog/geom](https://github.com/vercel-labs/zerolang/tree/main/catalog/geom)** `official` — Geometry primitives, vectors, and intersection routines for 2D/3D rendering. · `9 routines` · `9 .hex`
 - **[catalog/rast](https://github.com/vercel-labs/zerolang/tree/main/catalog/rast)** `official` — Triangle and span rasterization routines in raw machine code. · `3 routines` · `3 .hex`
 
